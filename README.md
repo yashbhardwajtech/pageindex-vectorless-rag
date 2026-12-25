@@ -13,7 +13,7 @@ Isme koi vector database, chunking ya embeddings nahi lagte — PageIndex PDF ko
    Required keys:
    - `PAGEINDEX_API_KEY` (https://dash.pageindex.ai se)
    - `GEMINI_API_KEY` (https://aistudio.google.com/apikey se)
-   - `GEMINI_MODEL` (optional, default: `gemini/gemini-2.5-flash`)
+   - `GEMINI_MODEL` (optional, default: `gemini/gemini-3.5-flash-lite`)
 
 2. Virtual environment already bana hua hai aur packages installed hain. Agar kabhi reinstall karna ho:
    ```powershell
